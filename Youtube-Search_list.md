@@ -90,4 +90,6 @@ YoutubeDAO 파일에 있는 함수를 선언해준다.
 
 ## 8. main.jsp 유저 페이지
 
+[main.jsp](https://github.com/OnepageLMS/youtubeAPI_yw/blob/master/youtubeAPI/src/main/webapp/WEB-INF/views/main.jsp)
+
 사용자가 유튜브 영상 검색할 수 있는 검색창을 만들고, 검색 keyword를 전송해 그 결과를 받아오면 같은 페이지에 결과 리스트를 나타낸다.
